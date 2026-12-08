@@ -1,9 +1,9 @@
 {
   "publicUrl": "https://shareweb.slomz.is-a.dev",
   "tunnel": "direct",
-  "wanIp": "195.7.10.156",
+  "wanIp": "195.7.10.144",
   "tunnelPort": 8443,
   "directReachable": true,
-  "directUrl": "https://195.7.10.156:8443",
-  "updatedAt": "2026-12-08T18:26:03.049Z"
+  "directUrl": "https://195.7.10.144:8443",
+  "updatedAt": "2026-12-08T21:17:31.656Z"
 }
